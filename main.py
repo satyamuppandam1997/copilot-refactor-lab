@@ -37,3 +37,13 @@ def sum_of_squares(numbers):
     """
     # This function has been simplified.
     return sum(n * n for n in numbers)
+
+# Example usage
+if __name__ == "__main__":
+    arr = [64, 34, 25, 12, 22, 11, 90]
+    sorted_arr = bubble_sort(arr)
+    print("Sorted array is:", sorted_arr)
+
+    numbers = [1, 2, 3, 4, 5]
+    result = sum_of_squares(numbers)
+    print("Sum of squares:", result)
